@@ -233,12 +233,9 @@
     grid-template-columns: 1fr; 
   }  
 
-  .programs-hero-layout { 
-    padding: 40px 0; 
-  }
-
   .programs-hero-layout {
     position: relative;
+    padding: 40px 0; 
   }
 
   .hero-side-note {
