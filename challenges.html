@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore TechBridge's practical Data Analytics and Web Development learning programs.">
+  <title>Our Programs | TechBridge</title>
+  <link rel="icon" href="images/techbridge-logo.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="challenges.css">
+  <script src="challenges.js" defer></script>
+</head>
+<body>
+    <header class="container nav-bar" id="top">
+        <a class="brand" href="index.html" aria-label="TechBridge home">
+        <span><img src="images/techbridge-logo.png" width="120" height="40" alt="techbridge-logo" style="margin-left: -10px; margin-bottom: -10px;"><small>BY BASELINK SERVICES LIMITED</small></span>
+        </a>
+
+        <nav class="desktop-links" aria-label="Main nav">
+            <a href="index.html">Home</a>
+            <a href="index.html#about">About</a>
+            <a href="programs.html" aria-current="page">Programs</a>
+
+            <details class="nav-dropdown">
+                <summary>Internship <span>&blacktriangledown;</span></summary>
+
+                <div class="dropdown-menu">
+                    <a href="index.html#internship">Internship Summary</a>
+                    <a href="internship.html">Internship Tasks</a>
+                    <a href="challenges.html">Challenge Hub</a>
+                </div>
+            </details>
+
+            <a href="index.html#community">Community</a>
+        </nav>
+
+        <a class="button button-navy hidediv" href="https://forms.gle/zQ1eYxcA5tEY6vzr9" target="_blank" rel="noopener noreferrer">Apply now &#8599;&#65038;</a>
+
+        <details class="mobile-nav">
+            <summary>&uArr; Menu</summary>
+            <nav aria-label="Mobile navigation">
+                <a href="index.html">Home</a>
+                <a href="programs.html" aria-current="page">Programs</a>
+                <details class="nav-dropdown">
+                    <summary>Internship ▾</summary>
+
+                    <div class="dropdown-menu">
+                        <a href="index.html#internship">Internship Summary</a>
+                        <a href="internship.html">Internship Tasks</a>
+                        <a href="challenges.html">Challenge Hub</a>
+                    </div>
+                </details>
+                <a href="index.html#community">Community</a>
+                <a href="#apply">Apply</a>
+            </nav>
+        </details>
+    </header>
+
+    <main class="challenges-page">
+        <section class="challenges-hero">
+            <div class="container">
+                <p class="eyebrow">PUT YOUR SKILLS TO WORK</p>
+                <h1>Learn it. Build it. <span>Prove it.</span></h1>
+                <p>Take on practical challenges designed to help you apply what you've learned and build projects you can show off.</p>
+
+                <a href="#challenge-list" class="button button-lime">Explore Challenges</a>
+            </div>
+        </section>
+
+        <section class="challenge-section container" id="challenge-list">    
+            <div class="section-heading">
+                <div>
+                    <p class="subhead">01 / THE CHALLENGE HUB</p>
+                    <h2>Choose your next<br><span class="muted-text">challenge</span></h2>
+                </div>
+                
+                <div>
+                    <p class="muted-text">Pick a track, choose your difficulty level, and get building.</p>
+                </div>
+            </div>
+
+            <div class="challenge-filters">
+                <div class="filter-group">
+                    <label for="track-filter">Learning Track</label>
+
+                    <select id="track-filter">
+                    <option value="all">All Tracks</option>
+                    <option value="Data Analytics">Data Analytics</option>
+                    <option value="Web Development">Web Development</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="difficulty-filter">Difficulty</label>
+
+                    <select id="difficulty-filter">
+                    <option value="all">All Levels</option>
+                    <option value="Beginner">Beginner</option>
+                    <option value="Intermediate">Intermediate</option>
+                    <option value="Advanced">Advanced</option>
+                    </select>
+                </div>
+            </div>
+
+            <p class="challenge-count" id="challenge-count" aria-live="polite"></p>
+
+            <div class="challenge-grid" id="challenge-grid">
+            </div>
+
+            <p class="no-challenges" id="no-challenges" hidden> No challenges match your selected filters.</p>
+        </section>
+
+        <dialog class="challenge-modal" id="challenge-modal">
+            <div class="modal-content">
+            <button type="button" class="modal-close" id="close-modal" aria-label="Close challenge details">&times;</button>
+            <p class="subhead" id="modal-track"></p>
+            <h2 id="modal-title"></h2>
+            <p class="modal-description" id="modal-description"></p>
+            <div class="modal-details">
+                <div>
+                <h3>Objective</h3>
+                <p id="modal-objective"></p>
+                </div>
+
+                <div>
+                <h3>Skills and Tools</h3>
+                <p id="modal-skills"></p>
+                </div>
+
+                <div>
+                <h3>Expected Outcome</h3>
+                <p id="modal-outcome"></p>
+                </div>
+
+                <div>
+                <h3>Final Deliverable</h3>
+                <p id="modal-deliverable"></p>
+                </div>
+            </div>
+            </div>
+        </dialog>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-top">
+        <div>
+            <a class="brand" href="#top">
+            <span><img src="images/techbridge-logo.png" width="120" height="40" alt="techbridge-logo" style="margin-left: -10px; margin-bottom: -10px;"><small>BY BASELINK SERVICES LIMITED</small></span>
+            </a>
+            <p>Bridging Learning to Real-World Experience.</p>
+        </div>
+        <div class="footer-links">
+            <div>
+            <h3>Explore</h3>
+            <a href="index.html">Home</a>
+            <a href="index.html#about">About</a>
+            <a href="programs.html">Programs</a>
+            <a href="index.html#internship">Internship</a>
+            <a href="internship.html" style="margin-left: 10px;">Internship Tasks</a>
+            <a href="challenges.html" style="margin-left: 10px;">Challenge Hub</a>
+            <a href="index.html#apply">Apply</a>
+            <a href="index.html#community">Community</a>
+            </div>
+            <div>
+            <h3>Connect</h3>
+            <a href="mailto:techbridgebaslink@gmail.com">Email</a>
+            <a href="https://www.linkedin.com/company/techbridge-services/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://www.facebook.com/p/Baselink-Services-100066771475783/" target="_blank" rel="noopener noreferrer">Facebook</a>
+            </div>
+        </div>
+        </div>
+        <div class="container footer-bottom">
+        <span>&copy; 2026 TechBridge by Baselink Services Limited</span>
+        </div>
+    </footer>
+</body>
+</html>
