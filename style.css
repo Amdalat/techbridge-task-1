@@ -793,7 +793,7 @@ h2 {
     transition: none; 
   }
 
-  .programs-hero-layout > div:first-child, .tasks-hero-layout, .hero-left{
+  .programs-hero-layout > div:first-child, .tasks-hero-layout, .challenges-hero > .container, .hero-left{
     animation: none;
   }
 
@@ -815,7 +815,7 @@ h2 {
   }
 }
 
-.programs-hero-layout > div:first-child, .tasks-hero-layout, .hero-left, .hero-side-note {
+.programs-hero-layout > div:first-child, .tasks-hero-layout, .challenges-hero > .container, .hero-left, .hero-side-note {
   animation: fadeUp 0.8s ease;
 }
 

@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore TechBridge's practical Data Analytics and Web Development learning programs.">
+  <title>Our Programs | TechBridge</title>
+  <link rel="icon" href="images/techbridge-logo.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="internship.css">
+  <link rel="stylesheet" href="challenges.css">
+  <link rel="stylesheet" href="dashboard.css">
+  <script src="dashboard.js" defer></script>
+</head>
+<body>
+    <header class="container nav-bar" id="top">
+        <a class="brand" href="index.html" aria-label="TechBridge home">
+        <span><img src="images/techbridge-logo.png" width="120" height="40" alt="techbridge-logo" style="margin-left: -10px; margin-bottom: -10px;"><small>BY BASELINK SERVICES LIMITED</small></span>
+        </a>
+
+        <nav class="desktop-links" aria-label="Main nav">
+            <a href="index.html">Home</a>
+            <a href="index.html#about">About</a>
+            <a href="programs.html" aria-current="page">Programs</a>
+
+            <details class="nav-dropdown">
+                <summary>Internship <span>&blacktriangledown;</span></summary>
+
+                <div class="dropdown-menu">
+                    <a href="index.html#internship">Internship Summary</a>
+                    <a href="internship.html">Internship Tasks</a>
+                    <a href="challenges.html">Challenge Hub</a>
+                    <a href="dashboard.html">Intern Dashboard</a>
+                </div>
+            </details>
+
+            <a href="index.html#community">Community</a>
+        </nav>
+
+        <a class="button button-navy hidediv" href="https://forms.gle/zQ1eYxcA5tEY6vzr9" target="_blank" rel="noopener noreferrer">Apply now &#8599;&#65038;</a>
+
+        <details class="mobile-nav">
+            <summary>&uArr; Menu</summary>
+            <nav aria-label="Mobile navigation">
+                <a href="index.html">Home</a>
+                <a href="programs.html" aria-current="page">Programs</a>
+                <details class="nav-dropdown">
+                    <summary>Internship ▾</summary>
+
+                    <div class="dropdown-menu">
+                        <a href="index.html#internship">Internship Summary</a>
+                        <a href="internship.html">Internship Tasks</a>
+                        <a href="challenges.html">Challenge Hub</a>
+                        <a href="dashboard.html">Intern Dashboard</a>
+                    </div>
+                </details>
+                <a href="index.html#community">Community</a>
+                <a href="#apply">Apply</a>
+            </nav>
+        </details>
+    </header>
+
+    <main class="dashboard">
+        <section class="hero tasks-hero">
+            <div class="container tasks-hero-layout">
+                <div>
+                    <p class="subhead subhead-light"><span class="dot limedot"></span> <span id="intern-status">INTERNSHIP IN PROGRESS</span></p>
+
+                    <h1>Welcome back, <br><span> Amdalat!</span></h1>
+                    <!-- <p class="subhead subhead-light"><span class="lime-text">WEB DEVELOPMENT INTERN</span></p> -->
+                    
+                    <p class="subhead subhead-light"><span class="lime-text">Pick a track:</span></p>
+                    <div class="filters track-selection">
+                        <button data-filter="web dev" id="web-btn" class="active">
+                            Web Development
+                        </button>
+
+                        <button data-filter="data analysis" id="analytics-btn">
+                            Data Analytics
+                        </button>
+                    </div>
+
+                    <p class="hero-description">Build your web development or data analytics skills one practical task at a time. Follow the journey as an intern.</p>
+                
+                    <div class="actions">
+                        <a class="button button-border" href="#progress">Check Progress &darr;</a>
+                        <a class="button button-border" href="#task-tracker">Check Tasks &searr;</a>
+                    </div>
+                </div>
+                
+                <div class="hero-graphic code-editor">
+                    <div class="graphic-top">
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <span>internship.js</span>
+                    </div>
+
+                    <div class="graphic-body">
+                        <pre><code>
+const intern = "Alex";
+
+learn();
+build();
+repeat();
+
+// Your journey starts here.
+                            <span class="cursor"></span>
+                        </code></pre>
+                    </div>
+
+                    <div class="graphic-footer">
+                        <span>JAVASCRIPT</span>
+                        <span>UTF-8</span>
+                    </div>
+
+                    <span class="floating-tech html-tech">HTML</span>
+                    <span class="floating-tech css-tech">CSS</span>
+                    <span class="floating-tech js-tech">JavaScript</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="dashboard-section" id="progress">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <p class="subhead">01 / YOUR JOURNEY</p>
+                        <h2>Internship <span class="blue-text">Progress.</span></h2>
+                    </div>
+                    <p class="muted-text">See how far you have come in your internship.</p>
+                </div>
+
+                <div class="progress-card">
+                    <div class="progress-heading">
+                        <div>
+                            <p class="subhead">INTERNSHIP PROGRESS</p>
+                            <h2>You're making progress.</h2>
+                            <p class="muted-text">Every completed task brings you closer to your goal.</p>
+                        </div>
+
+                        <div class="progress-circle" id="progress-circle">
+                            <div class="circle-content">
+                                <h2 id="progress-percentage">0%</h2>
+                                <small>Completed</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="progress-stats">
+
+                        <div class="stat-card">
+                            <p>Total Tasks</p>
+                            <h2 id="total-tasks">8</h2>
+                        </div>
+
+                        <div class="stat-card">
+                            <p>Completed Tasks</p>
+                            <h2 id="completed-tasks">0</h2>
+                        </div>
+
+                        <div class="stat-card">
+                            <p>Remaining Tasks</p>
+                            <h2 id="remaining-tasks">8</h2>
+                        </div>
+
+                    </div>
+
+                    <p id="progress-text">0 / 8 Tasks Completed</p>
+
+                    <div class="progress-bar" id="progress-bar">
+                    </div>
+
+                    <div class="current-task">
+                        <p class="subhead">CONTINUE LEARNING</p>
+                        <h3 id="current-task">Current Task: Task 1</h3>
+
+                        <a href="#task-tracker" class="button button-navy">
+                            View Tasks &rarr;
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="dashboard-section tracker-section" id="task-tracker">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <p class="subhead">02 / INTERNSHIP ROADMAP</p>
+                        <h2>Your Internship <span class="blue-text">Tasks.</span></h2>
+                    </div>
+                    <p class="muted-text">Manage your tasks and keep track of your learning progress.</p>
+                </div>
+
+                <div class="filters">
+                    <button class="active" data-filter="all">All</button>
+                    <button data-filter="completed">Completed</button>
+                    <button data-filter="in progress">In Progress</button>
+                    <button data-filter="not started">Not Started</button>
+                </div>
+
+                <div class="dashboard-task-grid" id="task-grid">
+                </div>
+
+                <p id="task-notification" role="status"></p>
+            </div>
+        </section>
+
+        <section class="dashboard-section">
+            <div class="container">
+                <div class="challenge-banner">
+                    <div class="challenge-banner-content">
+                        <p class="subhead subhead-light">
+                            <span class="dot limedot"></span>
+                            03 / BEYOND YOUR INTERNSHIP
+                        </p>
+
+                        <h2> Learn it. Build it.<br> <span>Challenge yourself.</span></h2>
+
+                        <p>Put your knowledge into practice with real-world challenges designed to sharpen your skills.</p>
+
+                        <a href="challenges.html" class="button button-lime">Explore Challenges &#8599;&#65038;</a>
+                    </div>
+
+                    <div class="challenge-banner-stats">
+                        <h2>20</h2>
+                        <p>Practical Challenges</p>
+                        <hr>
+                        <p>2 Learning Tracks</p>
+                        <p>3 Difficulty Levels</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="dashboard-section technology-section">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <p class="subhead">04 / BEYOND THE BASICS</p>
+                        <h2>Modern Web <span class="blue-text">Technologies.</span></h2>
+                    </div>
+                    <p class="muted-text">Discover the technologies developers use to build modern web applications.</p>
+                </div>
+
+                <div class="technology-explorer">
+                    <div class="filters tech">
+                        <button class="active" data-tech="nextjs">Next.js
+                        </button>
+                        <button data-tech="vue">Vue.js</button>
+                        <button data-tech="angular">Angular</button>
+                        <button data-tech="backend">Backend Development</button>
+                    </div>
+
+                    <div class="technology-content" id="technology-content">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <dialog id="task-modal" class="challenge-modal">
+        <div class="modal-content">
+            <button id="close-modal" class="modal-close" aria-label="Close task details">&times;</button>
+
+            <div id="task-modal-content">
+            </div>
+        </div>
+    </dialog>
+
+    <footer class="footer">
+        <div class="container footer-top">
+        <div>
+            <a class="brand" href="#top">
+            <span><img src="images/techbridge-logo.png" width="120" height="40" alt="techbridge-logo" style="margin-left: -10px; margin-bottom: -10px;"><small>BY BASELINK SERVICES LIMITED</small></span>
+            </a>
+            <p>Bridging Learning to Real-World Experience.</p>
+        </div>
+        <div class="footer-links">
+            <div>
+            <h3>Explore</h3>
+            <a href="index.html">Home</a>
+            <a href="index.html#about">About</a>
+            <a href="programs.html">Programs</a>
+            <a href="index.html#internship">Internship</a>
+            <a href="internship.html" style="margin-left: 10px;">Internship Tasks</a>
+            <a href="challenges.html" style="margin-left: 10px;">Challenge Hub</a>
+            <a href="dashboard.html" style="margin-left: 10px;">Intern Dashboard</a>
+            <a href="index.html#apply">Apply</a>
+            <a href="index.html#community">Community</a>
+            </div>
+            <div>
+            <h3>Connect</h3>
+            <a href="mailto:techbridgebaslink@gmail.com">Email</a>
+            <a href="https://www.linkedin.com/company/techbridge-services/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://www.facebook.com/p/Baselink-Services-100066771475783/" target="_blank" rel="noopener noreferrer">Facebook</a>
+            </div>
+        </div>
+        </div>
+        <div class="container footer-bottom">
+        <span>&copy; 2026 TechBridge by Baselink Services Limited</span>
+        </div>
+    </footer>
+</body>
+</html>
